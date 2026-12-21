@@ -24,6 +24,12 @@ repositório (arquivo `entrega_atividade.zip`), porque passam do limite de
 - `dados_municipios_ce/rreo_2020..2026.csv` - dados dos 184 municípios do
   Ceará (2020-2026)
 
+> **Por que no GitHub?** O arquivo com os dados completos é muito pesado e
+> não foi aceito pelo Google Classroom, que possui limite de tamanho por
+> envio. Por isso, a entrega foi publicada neste repositório do GitHub
+> (código, respostas e resumos no repositório; dados completos na Release
+> `v1.0`).
+
 ## Resultados
 
 - **UFs:** 1.134 combinações, 3.847.206 registros, maior volume no Ceará
