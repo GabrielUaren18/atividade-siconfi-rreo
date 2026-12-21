@@ -1,0 +1,10 @@
+# dados pesados (vão para a Release)
+dados/
+*.csv
+entrega_atividade.zip
+rreo_ufs.xlsx
+rreo_municipios_ce.xlsx
+
+# temporários
+__pycache__/
+*.pyc
