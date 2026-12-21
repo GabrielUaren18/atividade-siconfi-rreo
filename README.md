@@ -1,4 +1,8 @@
-# Atividade Siconfi/RREO - Ciência de Dados (IFCE Boa Viagem)
+# Atividade: Extração e Manipulação de Dados do Siconfi
+
+**Instituto Federal do Ceará - Campus Boa Viagem**
+**Disciplina:** Ciência de Dados - Professor Magno Prudencio
+**Equipe:** Gabriel Uaren e Halef Alves de Morais
 
 Coleta, tratamento e consolidação dos dados do **RREO** (Relatório Resumido da
 Execução Orçamentária) a partir da API do **Siconfi / Tesouro Nacional**.
