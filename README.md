@@ -2,7 +2,7 @@
 
 **Instituto Federal do Ceará - Campus Boa Viagem**
 **Disciplina:** Ciência de Dados - Professor Magno Prudencio
-**Equipe:** Gabriel Uaren e Halef Alves de Morais
+**Equipe:** Gabriel Uaren e Halef Alves de Morais (@221halef)
 
 Coleta, tratamento e consolidação dos dados do **RREO** (Relatório Resumido da
 Execução Orçamentária) a partir da API do **Siconfi / Tesouro Nacional**.
